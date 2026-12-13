@@ -1,1 +1,1 @@
-# secondask-demos
+# SecondAsk Demos — Sample reports and templates for Estimate Reviver, Bookkeeper Document Hub, GEO Visibility Scan, and AI Security Pre-Audit. Building in public. Most customers didn't say no. Nobody asked twice.
